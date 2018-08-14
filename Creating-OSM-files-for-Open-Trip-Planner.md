@@ -49,7 +49,7 @@ def build_args
 
 ## Convert the Postgres ITN data to a routing table
 
-In the same  directory, you can open and run the `create_ihm_network_dataset.sql file.` Prior to running this, you should update the date such that it reflects the period being processed. The file reads in the itn_year schema and outputs to the itn_year_out schema.
+In the same  directory, you can open and run the `create_ihm_network_dataset.sql` file. Prior to running this, you should update the date such that it reflects the period being processed. The file reads in the itn_year schema and outputs to the itn_year_out schema.
 
 ## Convert the ITN routing data to an osm file.
 
