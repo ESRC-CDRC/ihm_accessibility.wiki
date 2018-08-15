@@ -9,5 +9,6 @@ The datasets involved are:
 Here we provide details of the data processing along with reference to the specific files, tool and data employed.
 
 The data linkage can be considered in three parts.
-1. [OSM File creation instructions](https://github.com/ESRC-CDRC/ihm_accessibility/wiki/ATCO-CIF-to-GTFS)
+1. [Conversion of ATCO-CIF to GTFS format](https://github.com/ESRC-CDRC/ihm_accessibility/wiki/ATCO-CIF-to-GTFS)
+2. [Conversion of Ordnance Survel GML to .osm format](https://github.com/ESRC-CDRC/ihm_accessibility/wiki/Creating-OSM-files-for-Open-Trip-Planner)
 2. [Building and running Open Trip Planner](https://github.com/ESRC-CDRC/ihm_accessibility/wiki/Building-and-Running-Open-Trip-Planner)
