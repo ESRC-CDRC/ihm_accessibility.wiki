@@ -1,12 +1,9 @@
-# Instruction for creating .osm files for open trip planner
-
-
-## Introduction
+# Introduction
 The objective of these instructions is to explain the process for converting OS ITN files downloaded from Edina Digimap into usable networks for use in Open Trip Planner.
 
-## Import ITN gml data into Postgres
+# Import ITN .gml data into Postgres
 
-Prior to beginning, a postgres database needs to be available with the postgis extension installed. Once complete, the firt stage of importing data can be completed in QGIS.
+Prior to beginning, a postgres database needs to be available with the postgis extension installed. Once complete, the first stage of importing data can be completed in QGIS.
 
 1. QGIS 2 should be used. QGIS 3 does not support the OS Translator plugin.
 2. Install the OS Translator 2 plugin
@@ -47,11 +44,11 @@ def build_args
   6. Set the input directory as the file containing the appropriate ITN gml data.
 6. The tool will run and if successful, a new schema will have been created in the database with the appropriates data files.
 
-## Convert the Postgres ITN data to a routing table
+# Convert the Postgres ITN data to a routing table
 
 In the same  directory, you can open and run the `create_ihm_network_dataset.sql` file. Prior to running this, you should update the date such that it reflects the period being processed. The file reads in the itn_year schema and outputs to the itn_year_out schema.
 
-## Convert the ITN routing data to an osm file.
+# Convert the ITN routing data to an osm file.
 
 In the same directory, the python file `ihm_python_ogr2ogr_script.python` can be used to convert the database data to an .osm file. You will need to update the working directory, the directory where the scripts are installed and the output directory. Also ensure that the table names and schemas are correct.
 
