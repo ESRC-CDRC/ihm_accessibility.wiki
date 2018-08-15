@@ -1,6 +1,6 @@
-# Pre-Processing the ATCO-CIF timetable
+# Pre-Processing the ATCO-CIF Timetable
 
-The first step in data preparation is to pre-process the ATCO-CIF timetable files. Not only does the ATCO-CIF file contain details of every route and arrival time, the file also contains the geographic location of each stop. In the data provides, the location for a select few stops was missing leading to the ATCO-CIF to GTFS file conversion failing. Once pre-processing is complete, it is then possible to perform the conversion to GTFS. A script for processing the ATCO-CIF files can be found in `/timetable_processing/`. The script, written in R, is called `atco_cif_preprocessing.R`. 
+The first step in data preparation is to pre-process the ATCO-CIF timetable files. Not only does the ATCO-CIF file contain details of every route and arrival time, the file also contains the geographic location of each bus stop. Examination of the data revealed that for a select few stops the lookup data was missing leading to the ATCO-CIF to GTFS file conversion failing. Once pre-processing is complete, it is then possible to perform the conversion to GTFS. The script for processing the ATCO-CIF files can be found in `/timetable_processing/`. The script, written in R, is called [atco_cif_preprocessing.R](https://github.com/ESRC-CDRC/ihm_accessibility/blob/master/timetable_processing/atco_cif_preprocessing.R). 
 
 To run the script:
 1. A directory should be created which contains the original ATCO-CIF file. The format used here is year_month.
