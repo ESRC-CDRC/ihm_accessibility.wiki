@@ -10,14 +10,14 @@ To run the script:
 
 # Conversion of processed ATCO-CIF to GTFS format
 
-Having prepared the ATCO-CIF file, it should now be possible to convert the data to GTFS format. GTFS [General Transit Feed Specification](https://developers.google.com/transit/gtfs/) is a industry standard format for the sharing of transit data. The conversion is performed using the onebusway-uk-atco-cif-to-gtfs.jar programe. The Github repo can be found [here](onebusaway-uk-atco-cif-to-gtfs-converter.jar). To run the script, the following steps must be taken.
+Having prepared the ATCO-CIF file, it should now be possible to convert the data to GTFS format. GTFS [General Transit Feed Specification](https://developers.google.com/transit/gtfs/) is a industry standard format for the sharing of transit data. The conversion is performed using the onebusway-uk-atco-cif-to-gtfs.jar program. The Github repository can be found [here](onebusaway-uk-atco-cif-to-gtfs-converter.jar). To run the script, the following steps must be taken.
 
 1. Navigate to the directory containing the processed CIF file created in Part 1.
-2. Run the following line in to run the converter file.
+2. Run the following line in terminal to run the converter file. (This can also be run using the Anaconda Prompt Terminal if using Windows)
 
 `java -jar onebusaway-uk-atco-cif-to-gtfs-converter.jar --vehicleType="bus" ATCO_430_BUS_Processed.CIF gtfs_output_path.gtfs`
 
-It is quite possible that an error will be thrown when the script is run. The error message is not overly clear, however, might include reference to a specific line in the CIF file or information about a missing stop ID. In the case of a missing Stop ID, this means that the supplementary information about the stop is not present at the end of the CIF file. It may be necessary to use alternative data sources to identify the stop position. Note, the stop position is recorded in OS Eastings and Northings.
+It is quite possible that an error will be thrown when the script is run. The error message is not overly clear, however, might include reference to a specific line in the CIF file or information about a missing stop ID. In the case of a missing Stop ID, this means that the supplementary information about the stop is not present at the end of the CIF file. It may be necessary to use alternative data sources to identify the stop position. Note, the stop position is recorded in OS Easting and Northing.
 
 
 
