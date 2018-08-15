@@ -6,8 +6,6 @@ The datasets involved are:
 * Ordnance Survey ITN data
 * Naptan Stops
 
-Here we provide details of the data preparation and processing along with reference to the specific files, tool and data employed.
-
 As part of the data preparation process, it is necessary that the Bus timetables and Ordnance Survey data be transformed into a format suitable for use with OpenTripPlanner. It is necessary that the bus timetable be converted from ATCO-CIF format to GTFS format and that the Ordnance Survey Data be converted from gml to the OpenStreetMap format, .osm) 
 
 1. [Conversion of ATCO-CIF to GTFS format](https://github.com/ESRC-CDRC/ihm_accessibility/wiki/ATCO-CIF-to-GTFS)
