@@ -1,17 +1,13 @@
-Welcome to the IHM wiki!
+Welcome to the IHM Accessibility Analysis wiki! This document provides details of the steps required to calculate bus based accessibility using bus timetables, recorded in the ATCO-CIF format, and Ordnance Survey ITN transport network data. The analysis makes use of OpenTripPlanner (see [http://www.opentripplanner.org/](http://www.opentripplanner.org/)), an open-source routing engine.
 
-This document provides details of the various code used as part of the project outside of the JDI Lab.
+The datasets involved are:
 
-# Creation of .osm files
+* Bus Timetables (ATCO-CIF format)
+* Ordnance Survey ITN data
+* Naptan Stops
 
-[OSM File creation instructions](https://github.com/ESRC-CDRC/ihm_accessibility/wiki/ATCO-CIF-to-GTFS)
+Here we provide details of the data processing along with reference to the specific files, tool and data employed.
 
-# Building and Running Open Trip Planner
-
-[Building and running Open Trip Planner](https://github.com/ESRC-CDRC/ihm_accessibility/wiki/Building-and-Running-Open-Trip-Planner)
-
-# Accessibility Analysis
-
-The following wiki pages are associated with the accessibility analysis. 
-
-[Open Trip Planner](https://github.com/ESRC-CDRC/ihm_accessibility/wiki/Creating-OSM-files-for-Open-Trip-Planner)
+The data linkage can be considered in three parts.
+1. [OSM File creation instructions](https://github.com/ESRC-CDRC/ihm_accessibility/wiki/ATCO-CIF-to-GTFS)
+2. [Building and running Open Trip Planner](https://github.com/ESRC-CDRC/ihm_accessibility/wiki/Building-and-Running-Open-Trip-Planner)
