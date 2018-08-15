@@ -24,6 +24,7 @@ Dependent on operating system, the following steps should be taken.
 `java -jar onebusaway-uk-atco-cif-to-gtfs-converter.jar --vehicleType="bus" <input_file>.CIF <output_file_name>.gtfs`
 
 For example:
+
 `java -jar onebusaway-uk-atco-cif-to-gtfs-converter.jar --vehicleType="bus" ATCO_430_BUS_Processed.CIF gtfs_output_path.gtfs`
 
 It is quite possible that an error will be thrown when the script is run. The error message is not overly clear, however, might include reference to a specific line in the CIF file or information about a missing stop ID. In the case of a missing Stop ID, this means that the supplementary information about the stop is not present at the end of the CIF file. It may be necessary to use alternative data sources to identify the stop position. Note, the stop position is recorded in OS Easting and Northing.
