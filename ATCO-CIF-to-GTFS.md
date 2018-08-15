@@ -8,7 +8,7 @@ To run the script:
 3. Update the `Working Directory` to the directory containing the ATCO-CIF file.
 4. Select and run the remainder of the script. A new file, `ATCO_430_BUS_Processed.CIF` will be created in the working directory. It is advisable that you rename the script to match the timetable validity period.
 
-# Conversion of processed ATCO-CIF to GTFS format
+# Processed ATCO-CIF to GTFS format
 
 Having prepared the ATCO-CIF file, it should now be possible to convert the data to GTFS format. GTFS [General Transit Feed Specification](https://developers.google.com/transit/gtfs/) is a industry standard format for the sharing of transit data. The conversion is performed using the onebusway-uk-atco-cif-to-gtfs.jar program. The Github repository can be found [here](onebusaway-uk-atco-cif-to-gtfs-converter.jar). 
 
