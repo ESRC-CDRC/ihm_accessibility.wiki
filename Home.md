@@ -15,4 +15,4 @@ As part of the data preparation process, it is necessary that the Bus timetables
 
 Once the input data have been transformed, it is then possible to perform the accessibility analysis using Open Trip Planner. Here, the goal is to calculate the journey time between Output Area Population Weighted Centroids and a collection of key POIs including GPs, Clinics, Hospitals, Train Stations and Supermarkets. 
 
-3. [Building and running Open Trip Planner](https://github.com/ESRC-CDRC/ihm_accessibility/wiki/Building-and-Running-Open-Trip-Planner)
+3. [Building and running Open Trip Planner](https://github.com/ESRC-CDRC/ihm_accessibility/wiki/3.-Building-and-Running-Open-Trip-Planner)
