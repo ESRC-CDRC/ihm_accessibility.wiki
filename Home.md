@@ -1,6 +1,6 @@
 Welcome to the IHM Accessibility Analysis wiki! This wiki provides details of the steps required to calculate bus based accessibility using bus timetables, recorded in the ATCO-CIF format, and Ordnance Survey ITN transport network data. The analysis makes use of OpenTripPlanner (see [http://www.opentripplanner.org/](http://www.opentripplanner.org/)), an open-source routing engine.
 
-As a first step, download a copy of the repository to your local machine. To do this, select `clone or download` and then select `download zip`.
+As a first step, download a copy of the repository to your local machine. To do this, select `clone` or `download` and then select `download zip`.
 
 The datasets involved are:
 
